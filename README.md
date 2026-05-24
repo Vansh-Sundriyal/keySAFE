@@ -1,16 +1,108 @@
-# React + Vite
+# keySAFE - Password Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive password manager web application built using React and Tailwind CSS.  
+keySAFE allows users to securely manage website credentials with features like add, edit, delete, and copy passwords through a clean and user-friendly interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Add and save website credentials
+- Edit existing passwords
+- Delete saved credentials
+- Copy username or password to clipboard
+- Responsive and modern UI
+- Toast notifications for user feedback
+- Data persistence using browser local storage
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Frontend
+- React.js
+- Tailwind CSS
+- Vite
+
+### Other Tools
+- React Hot Toast
+
+---
+
+## Project Structure
+
+```bash
+keySAFE/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/keySAFE.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd keySAFE
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+The application will run locally on:
+
+```bash
+http://localhost:5173
+```
+
+---
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## Preview Production Build
+
+```bash
+npm run preview
+```
+
+---
+## Author
+
+Vansh Sundriyal
+
+- GitHub: https://github.com/Vansh-Sundriyal
+- LinkedIn: https://www.linkedin.com/in/vansh-sundriyal-844956353/
+
+---
